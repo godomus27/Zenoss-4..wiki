@@ -7,20 +7,39 @@ Welcome to the zenoss-4.2.5-2108.el6.x86_64!
 `  # yum localinstall /tmp/jre-8u144-linux-x64.rpm `
 `  #  java -version`
 `  #  yum install openssh-clients wget vim-enhanced`
-`  #  rpm -ivh http://deps.zenoss.com/yum/zenossdeps-4.2.x-1.el6.noarch.rpm`
-`  #  rpm -ivh http://dev.mysql.com/get/mysql-community-release-el6-5.noarch.rpm`
+`[root@zentest /]# wget http://downloads.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm`
+--2017-10-01 09:57:20--  http://downloads.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm
+Resolving downloads.sourceforge.net... 216.34.181.59
+Connecting to downloads.sourceforge.net|216.34.181.59|:80... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://netcologne.dl.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm [following]
+--2017-10-01 09:57:20--  https://netcologne.dl.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm
+Resolving netcologne.dl.sourceforge.net... 78.35.24.46, 2001:4dd0:1234:6::5f
+Connecting to netcologne.dl.sourceforge.net|78.35.24.46|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 123063789 (117M) [application/octet-stream]
+Saving to: `zenoss_core-4.2.5-2108.el6.x86_64.rpm'
 
-`  #  yum install mysql-community-server -y`
+100%[=======================================================================================================================================================>] 123,063,789 59.6M/s   in 2.0s    
+
+2017-10-01 09:57:22 (59.6 MB/s) - `zenoss_core-4.2.5-2108.el6.x86_64.rpm' saved [123063789/123063789]
+
+`[root@zentest /]# ls  zenoss_core-4.2.5-2108.el6.x86_64.rpm`
+
+
+`  [root@zentest /]#  rpm -ivh http://deps.zenoss.com/yum/zenossdeps-4.2.x-1.el6.noarch.rpm`
+`  [root@zentest /]# rpm -ivh http://dev.mysql.com/get/mysql-community-release-el6-5.noarch.rpm`
+
+`  [root@zentest /]#  yum install mysql-community-server -y`
   
-` #  /etc/init.d/mysqld start`
+` [root@zentest /]#  /etc/init.d/mysqld start`
  
-` # /etc/init.d/mysqld status`
+` [root@zentest /]# /etc/init.d/mysqld status`
  
-`  # yum localinstall zenoss_core-4.2.5-2108.el6.x86_64.rpm -y`
+`  [root@zentest /]# yum localinstall zenoss_core-4.2.5-2108.el6.x86_64.rpm -y`
 
-`  # /etc/init.d/zenoss start`
+`  [root@zentest /]# /etc/init.d/zenoss start`
 
-`  # yum install net-snmp-utils net-snmp-devel -y`
+`  [root@zentest /]# yum install net-snmp-utils net-snmp-devel -y`
 
-`  # service snmpd start`
-
+`  [root@zentest /]# service snmpd start`
