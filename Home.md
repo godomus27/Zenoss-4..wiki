@@ -2,27 +2,29 @@ Welcome to the zenoss-4.2.5-2108.el6.x86_64!
 
 ` #  cd /tmp`
 
-   `# wget http://sdlc-esd.oracle.com/ESD6/JSCDL/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jre-8u144-linux-x64.rpm?GroupName=JSC&FilePath=/ESD6/JSCDL/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jre-8u144-linux-x64.rpm&BHost=javadl.sun.com&File=jre-8u144-linux-x64.rpm&AuthParam=1506868359_2b7b6e07586f37c34f354a373978e252&ext=.rpm`
+`# wget http://sdlc-esd.oracle.com/ESD6/JSCDL/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jre-8u144-linux-x64.rpm?GroupName=JSC&FilePath=/ESD6/JSCDL/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jre-8u144-linux-x64.rpm&BHost=javadl.sun.com&File=jre-8u144-linux-x64.rpm&AuthParam=1506868359_2b7b6e07586f37c34f354a373978e252&ext=.rpm`
 
 `  # yum localinstall /tmp/jre-8u144-linux-x64.rpm `
 `  #  java -version`
 `  #  yum install openssh-clients wget vim-enhanced`
+
 `[root@zentest /]# wget http://downloads.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm`
---2017-10-01 09:57:20--  http://downloads.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm
-Resolving downloads.sourceforge.net... 216.34.181.59
-Connecting to downloads.sourceforge.net|216.34.181.59|:80... connected.
-HTTP request sent, awaiting response... 302 Found
-Location: https://netcologne.dl.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm [following]
---2017-10-01 09:57:20--  https://netcologne.dl.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm
-Resolving netcologne.dl.sourceforge.net... 78.35.24.46, 2001:4dd0:1234:6::5f
-Connecting to netcologne.dl.sourceforge.net|78.35.24.46|:443... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 123063789 (117M) [application/octet-stream]
-Saving to: `zenoss_core-4.2.5-2108.el6.x86_64.rpm'
+`--2017-10-01 09:57:20--  http://downloads.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm`
+`Resolving downloads.sourceforge.net... 216.34.181.59`
+`Connecting to downloads.sourceforge.net|216.34.181.59|:80... connected.`
+`HTTP request sent, awaiting response... 302 Found`
+`Location: https://netcologne.dl.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm [following]`
+`--2017-10-01 09:57:20--  https://netcologne.dl.sourceforge.net/project/zenoss/zenoss-4.2/zenoss-4.2.5/zenoss_core-4.2.5-2108.el6.x86_64.rpm`
+`Resolving netcologne.dl.sourceforge.net... 78.35.24.46, 2001:4dd0:1234:6::5f`
+`Connecting to netcologne.dl.sourceforge.net|78.35.24.46|:443... connected.`
+`HTTP request sent, awaiting response... 200 OK`
+`Length: 123063789 (117M) [application/octet-stream]`
+`Saving to: `zenoss_core-4.2.5-2108.el6.x86_64.rpm'`
 
-100%[=======================================================================================================================================================>] 123,063,789 59.6M/s   in 2.0s    
+`100%[=======================================================================================================================================================>] 123,063,789 59.6M/s   in 2.0s    `
 
-2017-10-01 09:57:22 (59.6 MB/s) - `zenoss_core-4.2.5-2108.el6.x86_64.rpm' saved [123063789/123063789]
+`2017-10-01 09:57:22 (59.6 MB/s) - `zenoss_core-4.2.5-2108.el6.x86_64.rpm' saved [123063789/123063789]`
+
 
 `[root@zentest /]# ls  zenoss_core-4.2.5-2108.el6.x86_64.rpm`
 
