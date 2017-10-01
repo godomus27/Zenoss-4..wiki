@@ -49,3 +49,8 @@ https://www.java.com/en/download/manual.jsp#lin
 
 Add user SNMPV3
 http://xmodulo.com/configure-snmpv3-ubuntu-centos-cisco.html
+
+
+Create SNMPWalk for V3 Command 
+============ 
+snmpwalk -u ${device/zSnmpSecurityName} -X ${device/zSnmpPrivPassword} -A ${device/zSnmpAuthPassword} -a ${device/zSnmpAuthType} -x ${device/zSnmpPrivType} -l authnoPriv ${device/snmpwalkPrefix}${here/manageIp} -${device/zSnmpVer} -c${device/zSnmpCommunity}
