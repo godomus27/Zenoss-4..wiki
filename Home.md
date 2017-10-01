@@ -1,5 +1,6 @@
 Welcome to the zenoss-4.2.5-2108.el6.x86_64!
-
+Download Java JRE from
+https://www.java.com/en/download/manual.jsp#lin
 ` #  cd /tmp`
 
 `# wget http://sdlc-esd.oracle.com/ESD6/JSCDL/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jre-8u144-linux-x64.rpm?GroupName=JSC&FilePath=/ESD6/JSCDL/jdk/8u144-b01/090f390dda5b47b9b721c7dfaa008135/jre-8u144-linux-x64.rpm&BHost=javadl.sun.com&File=jre-8u144-linux-x64.rpm&AuthParam=1506868359_2b7b6e07586f37c34f354a373978e252&ext=.rpm`
