@@ -45,3 +45,6 @@ Welcome to the zenoss-4.2.5-2108.el6.x86_64!
 `  [root@zentest /]# yum install net-snmp-utils net-snmp-devel -y`
 
 `  [root@zentest /]# service snmpd start`
+
+Add user SNMPV3
+http://xmodulo.com/configure-snmpv3-ubuntu-centos-cisco.html
