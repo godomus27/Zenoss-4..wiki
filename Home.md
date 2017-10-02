@@ -54,3 +54,12 @@ http://xmodulo.com/configure-snmpv3-ubuntu-centos-cisco.html
 Create SNMPWalk for V3 Command 
 ============ 
 snmpwalk -u ${device/zSnmpSecurityName} -X ${device/zSnmpPrivPassword} -A ${device/zSnmpAuthPassword} -a ${device/zSnmpAuthType} -x ${device/zSnmpPrivType} -l authnoPriv ${device/snmpwalkPrefix}${here/manageIp} -${device/zSnmpVer} -c${device/zSnmpCommunity}
+
+
+
+
+https://www.zenoss.com/sites/default/files/zenoss-doc/6356/dox.platform/feature/snmp/snmp-v3-support.html
+
+
+https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3750x_3560x/software/release/12-2_53_se/configuration/guide/3750xscg/swsnmp.html
+
