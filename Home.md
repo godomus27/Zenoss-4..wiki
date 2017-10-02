@@ -63,30 +63,33 @@ https://www.zenoss.com/sites/default/files/zenoss-doc/6356/dox.platform/feature/
 
 https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3750x_3560x/software/release/12-2_53_se/configuration/guide/3750xscg/swsnmp.html
 
+* Setup SNMP V3 on Zenoss
+* Posted on July 31, 2015
+* Before you start, make sure that you have SNMP V3 already setup on your device.  You can refer to this post if you need to set it up.
 
-Setup SNMP V3 on Zenoss
-Add the device to Zenoss, and then edit the devices Configuration Properties, you’ll need to configure the following settings.
+* Add the device to Zenoss, and then edit the devices Configuration Properties, you’ll need to configure the following settings.
 
-Zenoss setting name        Options
-zSnmpSecurityName          [user]
-zSnmpPrivType                   (AES or DES)
-zSnmpPrivPassword          PASSPHRASE
-zSnmpAuthType                  (MD5 or SHA)
-zSnmpAuthPassword         PASSPHRASE
-zSnmpVer                           v3
+* Zenoss setting name        Options
+* zSnmpSecurityName          [user]
+* zSnmpPrivType                   (AES or DES)
+* zSnmpPrivPassword          PASSPHRASE
+* zSnmpAuthType                  (MD5 or SHA)
+* zSnmpAuthPassword         PASSPHRASE
+* zSnmpVer                           v3
 
-After all the above changes are made, Zenoss should start graphing the device.
+* After all the above changes are made, Zenoss should start graphing the device.
 
-The chart below shows which snmpwalk options match which Zenoss Configuration Properties.
+*  
 
-snmpwalk     Zenoss Configuration     snmpd.conf
--v                   zSnmpVers                        n/a
--u                   zSnmpSecurityName        createUser [user]
--x                   zSnmpPrivType                 (AES or DES)
--X                  zSnmpPrivPassword         PASSPHRASE
--a                  zSnmpAuthType                 (MD5 or SHA)
--A                  zSnmpAuthPassword        PASSPHRASE
+* The chart below shows which snmpwalk options match which Zenoss Configuration Properties.
 
-You can refer to the Zenoss wiki for more info.
+* snmpwalk     Zenoss Configuration     snmpd.conf
+* -v                   zSnmpVers                        n/a
+* -u                   zSnmpSecurityName        createUser [user]
+* -x                   zSnmpPrivType                 (AES or DES)
+* -X                  zSnmpPrivPassword         PASSPHRASE
+* -a                  zSnmpAuthType                 (MD5 or SHA)
+* -A                  zSnmpAuthPassword        PASSPHRASE
 
- 
+* You can refer to the Zenoss wiki for more info.
+
